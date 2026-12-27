@@ -10,23 +10,19 @@
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<a class="skip-link" href="#about">Skip to content</a>
+<a class="skip-link" href="#layout-content">Skip to content</a>
 <table id="tlayout" role="presentation">
   <tr>
     <td id="layout-menu">
       <nav class="menu-inner" aria-label="Site navigation">
         <div class="menu-category">Home</div>
-        <div class="menu-item"><a href="#about" class="current">About me</a></div>
+        <div class="menu-item"><a href="index.html" class="current" aria-current="page">About me</a></div>
         <div class="menu-item"><a href="files/Xiaojiang_Zhang_CV.pdf">CV (PDF)</a></div>
         <div class="menu-category">Research</div>
-        <div class="menu-item"><a href="#research">Interests</a></div>
-        <div class="menu-item"><a href="#publications">Publications</a></div>
-        <div class="menu-item"><a href="#experience">Experiences</a></div>
-        <div class="menu-item"><a href="#teaching">Teaching</a></div>
-        <div class="menu-item"><a href="#projects">Projects</a></div>
-        <div class="menu-item"><a href="#honors">Awards</a></div>
-        <div class="menu-item"><a href="#activities">Talks &amp; Service</a></div>
-        <div class="menu-item"><a href="#patents">Patent</a></div>
+        <div class="menu-item"><a href="publications.html">Publications</a></div>
+        <div class="menu-item"><a href="experiences.html">Experiences</a></div>
+        <div class="menu-item"><a href="projects.html">Projects</a></div>
+        <div class="menu-item"><a href="awards.html">Awards</a></div>
       </nav>
     </td>
     <td id="layout-content">
@@ -50,6 +46,12 @@
         <p>I study numerical methods for partial differential equations, with particular interests in multiscale kinetic problems and asymptotic-preserving schemes. My work includes radiative transfer, radiation magnetohydrodynamics, particle methods, and proton transport.</p>
       </section>
 
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="entry"><div class="date">Sep. 2016 - Aug. 2022</div><div><p><strong>Shanghai Jiao Tong University</strong></p><p>Ph.D. in Computational Mathematics. Advisor: Min Tang</p></div></div>
+        <div class="entry"><div class="date">Sep. 2012 - Jun. 2016</div><div><p><strong>Central South University</strong></p><p>B.Sc. in Mathematics and Applied Mathematics</p></div></div>
+      </section>
+
       <section id="research" aria-labelledby="research-title">
         <h2 id="research-title">Research Interests</h2>
         <ul>
@@ -60,117 +62,9 @@
         </ul>
       </section>
 
-      <section id="publications" aria-labelledby="publications-title">
-        <h2 id="publications-title">Publications and Accepted Papers</h2>
-        <ol class="publication-list">
-          <li class="publication">
-            <p><a class="paper-title" href="https://doi.org/10.1007/s10915-026-03373-x">Asymptotic-Preserving Particle-In-Cell Method for the Magnetized Vlasov–Poisson–Fokker–Planck Equation</a></p>
-            <p class="authors">Anjiao Gu, <strong>Xiaojiang Zhang</strong></p>
-            <p class="venue"><em>Journal of Scientific Computing</em>, 108, Article 49 (2026). <a href="https://doi.org/10.1007/s10915-026-03373-x">[DOI]</a></p>
-            <p class="paper-summary">Asymptotic-preserving particle methods for a strongly magnetized kinetic equation, with analysis of their asymptotic properties and uniform convergence.</p>
-          </li>
-          <li class="publication">
-            <p><a class="paper-title" href="https://arxiv.org/abs/2504.00340">Depth splitting method for the linear Boltzmann model of primary proton distribution</a></p>
-            <p class="authors"><strong>Xiaojiang Zhang</strong>, Xuemin Bai, Min Tang</p>
-            <p class="venue"><em>Communications in Computational Physics</em>, Accepted (2025). <a href="https://arxiv.org/abs/2504.00340">[arXiv]</a></p>
-            <p class="paper-summary">A deterministic solver combining scattering decomposition and depth splitting for proton transport, with dose distributions compared against Monte Carlo simulations.</p>
-            <p class="paper-note">Preprint title: A deterministic solver for the linear Boltzmann model of a single mono-directional proton beam.</p>
-          </li>
-          <li class="publication">
-            <p><a class="paper-title" href="https://doi.org/10.1016/j.jcp.2023.112368">A fully asymptotic preserving decomposed multi-group method for the frequency-dependent radiative transfer equations</a></p>
-            <p class="authors"><strong>Xiaojiang Zhang</strong>, Peng Song, Yi Shi, Min Tang</p>
-            <p class="venue"><em>Journal of Computational Physics</em>, 491, 112368 (2023). <a href="https://doi.org/10.1016/j.jcp.2023.112368">[DOI]</a></p>
-            <p class="paper-summary">A decomposed multi-group method with asymptotic-preserving frequency, time, and space discretizations in different radiation diffusion limits.</p>
-          </li>
-          <li class="publication">
-            <p><a class="paper-title" href="https://doi.org/10.1016/j.jcp.2021.110895">A spatial-temporal asymptotic preserving scheme for radiation magnetohydrodynamics in the equilibrium and non-equilibrium diffusion limit</a></p>
-            <p class="authors">Shi Jin, Min Tang, <strong>Xiaojiang Zhang</strong></p>
-            <p class="venue"><em>Journal of Computational Physics</em>, 452, 110895 (2022). <a href="https://doi.org/10.1016/j.jcp.2021.110895">[DOI]</a></p>
-            <p class="paper-summary">A decomposition of radiative intensity yields a space-time asymptotic-preserving scheme for both equilibrium and non-equilibrium diffusion limits.</p>
-          </li>
-          <li class="publication">
-            <p><a class="paper-title" href="https://doi.org/10.1137/20M1318031">Accurate Front Capturing Asymptotic Preserving Scheme for Nonlinear Gray Radiative Transfer Equation</a></p>
-            <p class="authors">Min Tang, Li Wang, <strong>Xiaojiang Zhang</strong></p>
-            <p class="venue"><em>SIAM Journal on Scientific Computing</em>, 43(3), B759–B783 (2021). <a href="https://doi.org/10.1137/20M1318031">[DOI]</a></p>
-            <p class="paper-summary">A prediction-correction-projection approach that captures front propagation in the nonlinear diffusion limit while preserving the free-streaming limit.</p>
-          </li>
-          <li class="publication">
-            <p><a class="paper-title" href="https://doi.org/10.1016/j.jcp.2021.110290">Semi-implicit front capturing schemes for the degenerate nonlinear radiative diffusion equation</a></p>
-            <p class="authors">Min Tang, <strong>Xiaojiang Zhang</strong></p>
-            <p class="venue"><em>Journal of Computational Physics</em>, 436, 110290 (2021). <a href="https://doi.org/10.1016/j.jcp.2021.110290">[DOI]</a></p>
-            <p class="paper-summary">Two semi-implicit front-capturing schemes for degenerate nonlinear radiative diffusion, examining accuracy, stability, and computational cost.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title">Experiences</h2>
-        <h3>Employment</h3>
-        <div class="entry"><div class="date">Jul. 2024 - present</div><div><p><strong>Central South University</strong></p><p>School of Mathematics and Statistics</p></div></div>
-        <div class="entry"><div class="date">Jul. 2022 - Jul. 2024</div><div><p><strong>Shanghai Jiao Tong University</strong></p><p>Institute of Natural Sciences</p><p>Postdoctoral Researcher. Mentors: H. P. Zhang and Min Tang</p></div></div>
-        <h3>Education</h3>
-        <div class="entry"><div class="date">Sep. 2016 - Aug. 2022</div><div><p><strong>Shanghai Jiao Tong University</strong></p><p>Ph.D. in Computational Mathematics. Advisor: Min Tang</p></div></div>
-        <div class="entry"><div class="date">Sep. 2012 - Jun. 2016</div><div><p><strong>Central South University</strong></p><p>B.Sc. in Mathematics and Applied Mathematics</p></div></div>
-      </section>
-
-      <section id="teaching" aria-labelledby="teaching-title">
-        <h2 id="teaching-title">Teaching Experience</h2>
-        <p><strong>Central South University (CSU)</strong></p><ul class="teaching-list">
-          <li><strong>Probability and Statistics</strong>, undergraduate course, Fall semester, 2025.</li>
-          <li><strong>Linear Algebra</strong>, undergraduate course, Spring semester, 2025.</li>
-          <li><strong>Statistical Inverse Problem</strong>, graduate course, Fall semester, 2025.</li>
-        </ul>
-      </section>
-
-      <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Research Projects</h2>
-        <ul class="project-list">
-          <li><strong>Young Scientists Fund, National Natural Science Foundation of China</strong><br><span class="small">Principal Investigator</span></li>
-          <li><strong>Young Scientists Fund, Natural Science Foundation of Hunan Province</strong><br><span class="small">Principal Investigator</span></li>
-          <li><strong>China Postdoctoral Science Foundation, 72nd General Program (Second Class)</strong><br><span class="small">Principal Investigator; Nov. 2022 - Jun. 2024</span></li>
-          <li><strong>Nuclear Science Challenge Program for National Defense Basic Research</strong><br><span class="small">Participant; Jan. 2017 - Dec. 2019</span></li>
-          <li><strong>Special Project, CAEP Inertial Confinement Center</strong><br><span class="small">Participant; Jan. 2018 - Dec. 2019</span></li>
-          <li><strong>Strategic Priority Research Program, Chinese Academy of Sciences</strong><br><span class="small">Participant; Jan. 2020 - Dec. 2024</span></li>
-        </ul>
-      </section>
-
-      <section id="honors" aria-labelledby="honors-title">
-        <h2 id="honors-title">Honors and Awards</h2>
-        <ul class="honors">
-          <li><span class="date">2023</span> - Chenxing Postdoctoral Program, Shanghai Jiao Tong University</li>
-          <li><span class="date">2022</span> - Outstanding Graduate, Shanghai Jiao Tong University</li>
-          <li><span class="date">2021</span> - Outstanding Student, Shanghai Jiao Tong University</li>
-          <li><span class="date">2021</span> - Wu Wenjun Scholarship, Shanghai Jiao Tong University</li>
-          <li><span class="date">2021</span> - Weichai Power Scholarship, Shanghai Jiao Tong University</li>
-          <li><span class="date">2016</span> - Outstanding Graduate, Central South University</li>
-          <li><span class="date">2014</span> - Huang Qianheng Scholarship, Central South University</li>
-        </ul>
-      </section>
-
-      <section id="activities" aria-labelledby="activities-title">
-        <h2 id="activities-title">Talks and Professional Service</h2>
-        <h3>Selected Talks</h3>
-        <ul>
-          <li>Workshop on Scientific Computing: Algorithms and Modeling, Shanghai Jiao Tong University, 2023.</li>
-          <li>Doctoral Workshop on Applied Mathematics, Fudan University, 2022.</li>
-          <li>Invited talk, TM20 Minisymposium, 19th Annual Meeting of the China Society for Industrial and Applied Mathematics.</li>
-          <li>Invited talk, 4th Peking University Workshop for Outstanding Doctoral Students in Computational and Applied Mathematics and 7th Beijing Graduate Forum on Computational Mathematics.</li>
-          <li>Student presentation, 2018 Annual Meeting of the Challenge Program on High-Accuracy and High-Resolution Computational Methods.</li>
-        </ul>
-        <h3>Professional Service</h3>
-        <ul>
-          <li>Workshop organization: Workshop on Kinetic and Fluid Equations, 2023.</li>
-        </ul>
-      </section>
-
-      <section id="patents" aria-labelledby="patents-title">
-        <h2 id="patents-title">Patent Application</h2>
-        <p>A simulation method for determining primary proton dose distributions based on probability density and operator splitting (patent application).</p>
-      </section>
-
       <div id="footer">
         <div id="footer-text">
-          <p>Last updated: October 29, 2026. Layout based on <a href="https://jemdoc.jaboc.net/">jemdoc</a>.</p>
+          <p>Last updated: December 28, 2026. Layout based on <a href="https://jemdoc.jaboc.net/">jemdoc</a>.</p>
           <p>Sources: <a href="https://faculty.csu.edu.cn/zhangxiaojiang/zh_CN/index.htm">university profile</a>, and the author's CV, with publication metadata checked against journal and preprint records.</p>
         </div>
       </div>
