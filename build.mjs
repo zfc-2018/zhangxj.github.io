@@ -74,7 +74,7 @@ const pages = [
     description: 'Xiaojiang Zhang, School of Mathematics and Statistics, Central South University. Numerical methods for PDEs, asymptotic-preserving schemes, and kinetic equations.',
     canonical: baseUrl,
     content: `<div class="profile">
-        <img class="portrait" src="images/zhang-xiaojiang.png" width="160" alt="Xiaojiang Zhang">
+        <img class="portrait" src="images/zhangxiaojiang.png" width="160" alt="Xiaojiang Zhang">
         <div class="profile-info">
           <p><strong>Xiaojiang Zhang, Ph.D.</strong><br>
           School of Mathematics and Statistics<br>
