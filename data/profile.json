@@ -38,11 +38,8 @@
   "awards": [
     { "year": "2023", "title": "Chenxing Postdoctoral Program, Shanghai Jiao Tong University" },
     { "year": "2022", "title": "Outstanding Graduate, Shanghai Jiao Tong University" },
-    { "year": "2021", "title": "Outstanding Student, Shanghai Jiao Tong University" },
     { "year": "2021", "title": "Wu Wenjun Scholarship, Shanghai Jiao Tong University" },
-    { "year": "2021", "title": "Weichai Power Scholarship, Shanghai Jiao Tong University" },
-    { "year": "2016", "title": "Outstanding Graduate, Central South University" },
-    { "year": "2014", "title": "Huang Qianheng Scholarship, Central South University" }
+    { "year": "2016", "title": "Outstanding Graduate, Central South University" }
   ],
   "talks": [
     "Workshop on Scientific Computing: Algorithms and Modeling, Shanghai Jiao Tong University, 2023.",
